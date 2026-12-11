@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#246b4b">
+  <title>農天 - 農業専用天気予報</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🌱 農天</h1>
+  <p>農業のための天気予報</p>
+</header>
+
+<main>
+  <section>
+    <h2>圃場情報</h2>
+    <select id="field">
+      <option value="ibar a">いばら圃場</option>
+      <option value="shibuno">渋野ハウス</option>
+      <option value="momijiyama">紅葉山ハウス</option>
+    </select>
+  </section>
+
+  <section>
+    <h2>今日の天気</h2>
+    <div id="weather">
+      気象データ接続準備中
+    </div>
+  </section>
+
+  <section>
+    <h2>農業気象情報</h2>
+    <div class="weather-info">
+      <p>🌡️ 気温：取得準備中</p>
+      <p>🌧️ 降水量：取得準備中</p>
+      <p>☀️ 日照時間：取得準備中</p>
+      <p>💧 湿度：取得準備中</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>農業注意報</h2>
+    <div id="alerts">
+      霜・高温・大雨などの注意情報
+    </div>
+  </section>
+
+  <section>
+    <h2>病害虫予測</h2>
+    <div id="pest">
+      予測機能準備中
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>農天 - 農業の未来をつくる</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
