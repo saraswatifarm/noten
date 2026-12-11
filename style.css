@@ -1,0 +1,50 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: sans-serif;
+  background: #f1f7f0;
+  color: #263b2b;
+}
+
+header {
+  padding: 25px 15px;
+  text-align: center;
+  background: #2e7d32;
+  color: white;
+  border-radius: 15px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+header p {
+  margin-bottom: 0;
+}
+
+h2 {
+  color: #2e7d32;
+}
+
+section {
+  margin-top: 20px;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #388e3c;
+  color: white;
+  font-size: 16px;
+}
